@@ -1,0 +1,20 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# requirements.txt  —  Air Calculator
+#
+# Python 3.11 compatible.
+#
+# Install:
+#   pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Computer vision
+opencv-python==4.9.0.80
+
+# Hand tracking (0.10.33 is the latest stable release for Python 3.11)
+mediapipe==0.10.33
+
+# Deep learning (CPU build; CUDA users may substitute tensorflow-gpu)
+tensorflow==2.15.0
+
+# Numerical computing
+numpy==1.26.4
